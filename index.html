@@ -61,6 +61,9 @@ h2{font-size:64px;line-height:1.15;margin-top:16px}
 .enche{height:100%;width:0;border-radius:10px;transition:width 1.1s cubic-bezier(.2,.8,.2,1)}
 .d1{background:#8A93A8}.d2{background:var(--laranja)}.d2b{background:#2E7D5B}
 .valor{width:110px;font-family:'Domine',Georgia,serif;font-size:40px;font-weight:700;color:var(--azul);text-align:right}
+.tempo{width:96px;font-size:26px;color:var(--suave);text-align:right;font-variant-numeric:tabular-nums}
+.barra .valor{width:84px}
+.nota b{display:inline;font-weight:700}.nota .ruim{color:var(--laranja)}.nota .bom{color:#2E7D5B}
 .nota{font-size:26px;color:var(--suave);margin-top:28px;line-height:1.4}
 .frase{font-size:88px;line-height:1.15;margin-top:32px}
 .props{display:flex;gap:40px;margin-top:56px}
@@ -90,7 +93,7 @@ h2{font-size:64px;line-height:1.15;margin-top:16px}
 #ant{right:150px}#prox{right:92px}
 .nav svg{width:22px;height:22px}
 #ajuda{position:fixed;left:24px;bottom:16px;color:#9AA3B8;font-size:14px;z-index:5}
-@media (prefers-reduced-motion:reduce){.a,.ativo .a{animation:none;opacity:1}.enche{transition:none}}
+@media (prefers-reduced-motion:reduce){.a,.ativo .a{animation:none;opacity:1}.enche{transition:width .8s ease-out}}
 </style>
 </head>
 <body>
@@ -149,7 +152,7 @@ para cada x em v:
 </div>
 </section>
 
-<section class="slide" data-notas="LAYZA (40 s). O teste mais claro é o de Coutinho e colegas, de 2026. Dezoito alunos foram divididos em dois grupos de nove. No primeiro dia, um grupo resolveu cinco questões de Python com o ChatGPT e o outro sem. Uma semana depois, todos fizeram uma versão parecida da lista, sem IA. Quem usou o ChatGPT caiu de 4,0 para 2,2 acertos e ficou mais lento; quem não usou subiu de 2,1 para 3,3. E os alunos se achavam melhores do que foram. É um estudo pequeno, sem teste estatístico, mas é o único que mediu isso.">
+<section class="slide" data-notas="LAYZA (40 s). O teste mais claro é o de Coutinho e colegas, de 2026. Dezoito alunos foram divididos em dois grupos de nove. No primeiro dia, um grupo resolveu cinco questões de Python com o ChatGPT e o outro sem. Uma semana depois, todos fizeram uma versão parecida da lista, sem IA. Quem usou o ChatGPT caiu de 4,0 para 2,2 acertos e levou 57 minutos em vez de 38; quem não usou subiu de 2,1 para 3,3 e ainda ficou um pouco mais rápido. E os alunos se achavam melhores do que foram. É um estudo pequeno, sem teste estatístico, mas é o único que mediu isso.">
 <h2 class="a" style="--i:1">O teste mais claro: o que sobra quando a IA sai?</h2>
 <p class="cita a" style="--i:1">Coutinho, Gorayeb e Viana Junior [2026], ENIAC</p>
 <div class="linha">
@@ -160,15 +163,15 @@ para cada x em v:
 <div class="grafico">
 <div class="grupo a" style="--i:4">
 <h3>Usou o ChatGPT no dia 1</h3>
-<div class="barra"><span class="nome">Dia 1, com IA</span><div class="trilho"><div class="enche d1" data-v="4.0"></div></div><span class="valor">4,0</span></div>
-<div class="barra"><span class="nome">Dia 2, sem IA</span><div class="trilho"><div class="enche d2" data-v="2.2"></div></div><span class="valor">2,2</span></div>
-<p class="nota">acertos de 5 · tempo médio subiu de 38 para 57 min</p>
+<div class="barra"><span class="nome">Dia 1, com IA</span><div class="trilho"><div class="enche d1" data-v="4.0"></div></div><span class="valor">4,0</span><span class="tempo">38 min</span></div>
+<div class="barra"><span class="nome">Dia 2, sem IA</span><div class="trilho"><div class="enche d2" data-v="2.2"></div></div><span class="valor">2,2</span><span class="tempo">57 min</span></div>
+<p class="nota">acertos de 5 e tempo médio · ficou <b class="ruim">50% mais lento</b></p>
 </div>
 <div class="grupo a" style="--i:5">
 <h3>Nunca usou IA</h3>
-<div class="barra"><span class="nome">Dia 1, sem IA</span><div class="trilho"><div class="enche d1" data-v="2.1"></div></div><span class="valor">2,1</span></div>
-<div class="barra"><span class="nome">Dia 2, sem IA</span><div class="trilho"><div class="enche d2b" data-v="3.3"></div></div><span class="valor">3,3</span></div>
-<p class="nota">acertos de 5 · ficou um pouco mais rápido</p>
+<div class="barra"><span class="nome">Dia 1, sem IA</span><div class="trilho"><div class="enche d1" data-v="2.1"></div></div><span class="valor">2,1</span><span class="tempo">56 min</span></div>
+<div class="barra"><span class="nome">Dia 2, sem IA</span><div class="trilho"><div class="enche d2b" data-v="3.3"></div></div><span class="valor">3,3</span><span class="tempo">52 min</span></div>
+<p class="nota">acertos de 5 e tempo médio · ficou <b class="bom">7% mais rápido</b></p>
 </div>
 </div>
 <p class="nota a" style="--i:7">Limites que os próprios autores apontam: 18 alunos, sem pré-teste e sem teste estatístico. A confiança declarada pelos alunos não acompanhou o desempenho.</p>

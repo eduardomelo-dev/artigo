@@ -41,8 +41,10 @@ Os estudos se dividem em quatro eixos:
 
 | Grupo | Dia 1 | 1 semana depois (sem IA) |
 |---|---|---|
-| Usou o ChatGPT no dia 1 | 4,0 de 5 (com IA) | 2,2 de 5 |
-| Nunca usou IA | 2,1 de 5 | 3,3 de 5 |
+| Usou o ChatGPT no dia 1 | 4,0 de 5 em 38 min (com IA) | 2,2 de 5 em 57 min (50% mais lento) |
+| Nunca usou IA | 2,1 de 5 em 56 min | 3,3 de 5 em 52 min (7% mais rápido) |
+
+Os valores são médias de acertos e de tempo e vêm da Tabela 3 do artigo original.
 
 Os próprios autores apontam limites: a amostra é pequena, não houve pré-teste e não houve teste estatístico.
 
@@ -60,7 +62,7 @@ Para afirmar que houve autonomia, a medida mais direta seria o aluno resolver e 
 | [`artigo/Artigo_AV2_Eduardo_Campelo.docx`](artigo/Artigo_AV2_Eduardo_Campelo.docx) | Artigo editável (Word) |
 | [`dados/quadro1_sintese_dos_estudos.csv`](dados/quadro1_sintese_dos_estudos.csv) | Quadro 1: os 14 estudos, quem resolve, se a IA estava na medição, o indicador e o que ele sustenta |
 | [`dados/quadro2_indicadores_e_inferencias.csv`](dados/quadro2_indicadores_e_inferencias.csv) | Quadro 2: o que cada tipo de indicador permite inferir |
-| [`dados/experimento_coutinho_2026.csv`](dados/experimento_coutinho_2026.csv) | Médias de acertos do experimento de Coutinho et al. (2026) usadas na apresentação |
+| [`dados/experimento_coutinho_2026.csv`](dados/experimento_coutinho_2026.csv) | Médias de acertos e de tempo do experimento de Coutinho et al. (2026) usadas na apresentação |
 | [`dados/referencias.csv`](dados/referencias.csv) | As 16 referências do artigo com ano e DOI: 14 estudos, a Resolução CNS 510/2016 e a Portaria CNPq 2.664/2026 |
 | [`index.html`](index.html) | A apresentação animada, publicada no GitHub Pages |
 
