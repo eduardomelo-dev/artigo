@@ -86,6 +86,13 @@ h2{font-size:64px;line-height:1.15;margin-top:16px}
 .etapa b.em{display:inline;font-size:inherit;letter-spacing:0}
 .prop ul{margin-top:14px;padding-left:30px}
 .prop li{font-size:27px;line-height:1.4;color:var(--suave);margin-top:10px}
+.prop7{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:72px;align-items:center;margin-top:48px}
+.prop7 .codigo{padding:44px}
+.passos3{list-style:none;display:flex;flex-direction:column;gap:36px}
+.passos3 li{display:flex;gap:28px;align-items:flex-start}
+.passos3 .n{flex:none;width:56px;height:56px;border-radius:50%;background:var(--laranja);color:#fff;font-family:'Domine',Georgia,serif;font-size:30px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.passos3 b{font-size:30px;color:var(--azul)}
+.passos3 p{font-size:28px;line-height:1.4;color:var(--suave);margin-top:6px}
 .props + .rodape{padding-top:32px}
 .rodape{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto}
 .fonte{font-size:24px;color:#5E6478}
@@ -206,17 +213,23 @@ para cada x em v:
 <p class="fecho a" style="--i:6">Não dá para dizer que a IA atrapalha, nem que ela ensina a resolver sozinho.</p>
 </section>
 
-<section class="slide" data-notas="EDUARDO (30 s). Propomos uma avaliação para AED I, com o código do começo. Na prática, a IA dá dicas, não a resposta. Logo depois, o aluno cria uma entrada que derruba o código, como um vetor só de negativos, e explica por quê. Uma semana depois, sem consulta, resolve uma tarefa nova: a posição do menor valor, com regra para empate. É uma proposta, ainda sem teste.">
-<h2 class="a" style="--i:1">Uma proposta de avaliação para AED I</h2>
-<p class="cita a" style="--i:1">Com o mesmo código do começo: o máximo que começa em zero</p>
-<div class="linha passos">
-<div class="etapa a" style="--i:2"><b>1. NA PRÁTICA</b><p>A IA dá dicas, não a resposta pronta.</p><p class="mini">“O que acontece se todos os valores forem negativos?”</p></div>
-<div class="seta a" style="--i:3"><svg class="ico" viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h40M32 3l10 9-10 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div class="etapa a" style="--i:3"><b>2. LOGO DEPOIS</b><p>O aluno cria uma entrada que derruba o código e explica a primeira troca do máximo.</p><p class="mini cod2">[-3, -7, -1] → 0, esperado -1</p></div>
-<div class="seta a" style="--i:4"><svg class="ico" viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h40M32 3l10 9-10 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-<div class="etapa a" style="--i:4"><b>3. UMA SEMANA DEPOIS</b><p>Sem consulta, uma tarefa nova: achar a <b class="em">posição do menor valor</b>, com regra para empate.</p><p class="mini">Mostra se ele adapta a lógica, não se decorou.</p></div>
+<section class="slide" data-notas="EDUARDO (30 s). Então como saber se o aluno aprendeu? Voltamos ao código do começo, o máximo que começa em zero. Propomos três passos. Na prática, a IA só dá uma dica, como: e se todos os valores forem negativos? Logo depois, o aluno mostra a entrada que derruba o código e explica o erro. E uma semana depois, sem IA, resolve uma tarefa nova: a posição do menor valor. Se ele adaptar a lógica sozinho, aí sim temos evidência de que aprendeu.">
+<h2 class="a" style="--i:1">Então, como saber se o aluno aprendeu?</h2>
+<p class="cita a" style="--i:1">Nossa proposta para AED I, usando o código do começo da apresentação</p>
+<div class="prop7">
+<div class="codigo a" style="--i:2">
+<p class="cod">max = 0
+para cada x em v:
+  se x &gt; max: max = x</p>
+<p class="teste">[3, 9, 4] → 9 <span class="ok">aceito</span><br>[-3, -7, -1] → 0 <span class="erro">errado, esperado -1</span></p>
 </div>
-<p class="nota a" style="--i:6">Junta o intervalo de uma semana de Coutinho et al. [2026] com as dicas avaliadas por Silva et al. [2026]. É uma proposta derivada da revisão, ainda sem teste.</p>
+<ol class="passos3">
+<li class="a" style="--i:3"><span class="n">1</span><div><b>Na prática, com IA</b><p>A IA dá uma dica, não a resposta: “e se todos os valores forem negativos?”</p></div></li>
+<li class="a" style="--i:4"><span class="n">2</span><div><b>Logo depois</b><p>O aluno mostra a entrada que derruba o código e explica por que o máximo não pode começar em zero.</p></div></li>
+<li class="a" style="--i:5"><span class="n">3</span><div><b>Uma semana depois, sem IA</b><p>Tarefa nova: achar a posição do menor valor. Se adaptar a lógica sozinho, há evidência de que aprendeu.</p></div></li>
+</ol>
+</div>
+<p class="nota a" style="--i:6">Junta a semana de intervalo de Coutinho et al. [2026] com as dicas de Silva et al. [2026]. É uma proposta do artigo, ainda sem teste.</p>
 </section>
 
 <section class="slide" data-notas="EDUARDO (25 s). Concluindo: a IA ajuda a acertar, mas as evidências de que ensina a resolver sozinho ainda são poucas. Os limites: olhamos só a SBC, com seleção nossa, e os estudos são pequenos. O próximo passo é comparar uma IA que só dá pistas com uma que entrega a solução. Obrigado! Ficamos abertos a perguntas.">
