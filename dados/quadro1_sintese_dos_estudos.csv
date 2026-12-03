@@ -1,0 +1,15 @@
+Estudo,Quem resolve,IA na medição,Indicador principal,O que sustenta
+Souza e Gheyi [2023],Modelo,Não se aplica,Problemas aceitos pelo juiz (71/100),Corretude observada do código gerado
+Delbone et al. [2024],Modelo,Não se aplica,Casos de teste por idioma e prompt,Efeito das instruções na resposta
+Pereira Filho et al. [2023],Modelo,Não se aplica,Aproveitamento e análise qualitativa,Qualidade das respostas para iniciantes
+Pimentel et al. [2025],Modelo (código do aluno),Não se aplica,Critérios de qualidade do feedback,"Qualidade da dica, não aprendizagem"
+Silva Junior et al. [2023],Estudante,"Sim, no pós-teste",Acertos por questão,Desempenho assistido
+Lira et al. [2024],Estudante,Alternada por bloco,Acertos e tempo,Comparação na mesma sessão
+Paiva et al. [2025],Estudante,Uso orientado no curso,Médias em atividades e provas,Desempenho em curso com IA
+Portela e Vieira [2025],Turmas,Não controlada,Taxa histórica de sucesso,"Associação temporal, sem causalidade"
+Miguel et al. [2025],Estudante e modelo,Sim,Registros de interação,Estratégias durante a ajuda
+Silva et al. [2026],Estudante,Alternada por sessão,Tentativas e pedidos de feedback,Uso da dica para revisar
+Coutinho et al. [2026],Estudante,Não (1 semana depois),Acertos e tempo sem IA,Indícios sobre retenção
+Vale e Viana Junior [2026],Estudante,Sim (grupo com IA),Tempo de depuração e qualidade,Custo de compreender código gerado
+Silva et al. [2024],Revisão,Não se aplica,Estratégias pedagógicas,Contexto do campo
+Bedin et al. [2026],Mapeamento,Não se aplica,Classificação de 101 estudos,Contexto e lacunas
