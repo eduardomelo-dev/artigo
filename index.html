@@ -69,6 +69,24 @@ h2{font-size:64px;line-height:1.15;margin-top:16px}
 .props{display:flex;gap:40px;margin-top:56px}
 .prop{background:#FBFAF6;border:2px solid #D8D0BE;border-radius:16px;padding:36px 40px;flex:1}
 .prop h3{font-size:34px;color:var(--laranja)}.prop p{font-size:28px;line-height:1.4;color:var(--suave);margin-top:12px}
+.pontos{display:flex;align-items:center;gap:12px;margin-top:36px}
+.pontos i{width:36px;height:36px;border-radius:8px;border:2px solid #5A6A90}
+.pontos i.on{background:var(--laranja2);border-color:var(--laranja2)}
+.pontos span{font-size:24px;color:var(--claro);margin-left:20px}
+.res{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:44px}
+.r{background:#283658;border-radius:16px;padding:32px 34px;display:flex;flex-direction:column}
+.r h3{font-size:32px;color:var(--laranja2)}
+.r p{font-size:27px;line-height:1.4;color:#E8ECF4;margin-top:12px}
+.r small{font-size:21px;line-height:1.4;color:var(--claro);margin-top:auto;padding-top:20px}
+.fecho{font-family:'Domine',Georgia,serif;font-size:36px;font-weight:700;color:var(--creme);margin-top:64px}
+.passos{margin-top:40px}
+.passos .etapa{display:flex;flex-direction:column}
+.etapa .mini{font-size:24px;color:var(--suave);margin-top:auto;padding-top:20px;font-style:italic}
+.etapa .cod2{font-family:'JetBrains Mono',monospace;font-style:normal;color:var(--laranja)}
+.etapa b.em{display:inline;font-size:inherit;letter-spacing:0}
+.prop ul{margin-top:14px;padding-left:30px}
+.prop li{font-size:27px;line-height:1.4;color:var(--suave);margin-top:10px}
+.props + .rodape{padding-top:32px}
 .rodape{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto}
 .fonte{font-size:24px;color:#5E6478}
 .obrigado{font-family:'Domine',Georgia,serif;font-size:44px;font-weight:700;color:var(--laranja)}
@@ -177,19 +195,38 @@ para cada x em v:
 <p class="nota a" style="--i:7">Limites que os próprios autores apontam: 18 alunos, sem pré-teste e sem teste estatístico. A confiança declarada pelos alunos não acompanhou o desempenho.</p>
 </section>
 
-<section class="slide escuro" data-notas="LAYZA (25 s). E esse é o ponto central do artigo: dos 12 estudos com dados, só esse testou o aluno sem IA, dias depois. Quase todo resultado positivo foi medido com a ferramenta aberta. Então não dá para dizer que a IA atrapalha, mas também não dá para dizer que ela ensina a resolver sozinho.">
-<h2 class="frase a" style="--i:1">Só <span class="risca">1 de 12</span> estudos testou o aluno sem IA, dias depois da prática.</h2>
-<p class="lead a" style="--i:3">Quase todas as evidências favoráveis mediram o aluno com a IA aberta. O resultado mistura o que ele sabe com o que a ferramenta fez.</p>
+<section class="slide escuro" data-notas="LAYZA (35 s). Os 12 estudos mostram três coisas. Com a IA aberta, o aluno resolve mais e mais rápido, mas isso mede o aluno junto com a ferramenta. Quando a IA só dá dicas, ele volta ao próprio código, mas isso ainda não mede autonomia. E quando a IA sai, aparece o custo: menos acertos e tempo perdido depurando código que não entendia. Por isso, não dá para dizer que a IA atrapalha, nem que ensina a resolver sozinho.">
+<h2 class="a" style="--i:1">Só <span class="risca">1 de 12</span> estudos testou o aluno sem IA, dias depois da prática</h2>
+<div class="pontos a" style="--i:2" role="img" aria-label="12 estudos com dados; só 1 testou sem IA dias depois"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><span>cada quadrado é um estudo com dados; o laranja é Coutinho et al. [2026]</span></div>
+<div class="res">
+<div class="r a" style="--i:3"><h3>Com a IA aberta</h3><p>O aluno resolve mais e mais rápido. É consistente, mas mede o aluno junto com a ferramenta.</p><small>Silva Junior et al. [2023], Lira et al. [2024], Paiva et al. [2025]</small></div>
+<div class="r a" style="--i:4"><h3>Quando a IA só dá dicas</h3><p>O aluno volta ao próprio código e tenta de novo. Combina com autonomia, mas ainda não a mede.</p><small>Pimentel et al. [2025], Miguel et al. [2025], Silva et al. [2026]</small></div>
+<div class="r a" style="--i:5"><h3>Quando a IA sai</h3><p>Aparece o custo: menos acertos e tempo perdido depurando código que o aluno não entendia.</p><small>Coutinho et al. [2026], Vale e Viana Junior [2026]</small></div>
+</div>
+<p class="fecho a" style="--i:6">Não dá para dizer que a IA atrapalha, nem que ela ensina a resolver sozinho.</p>
 </section>
 
-<section class="slide" data-notas="LAYZA (30 s). Concluindo: a IA ajuda o aluno a acertar, mas as evidências de que ele aprende a resolver sozinho ainda são poucas. Propomos duas coisas para AED I: usar a IA para dar dicas, não respostas, e avaliar com uma tarefa nova, sem consulta, uma semana depois, como fez esse experimento. Os limites: olhamos só a SBC, com seleção nossa e estudos pequenos. EDUARDO (5 s): Obrigado! Ficamos abertos a perguntas.">
+<section class="slide" data-notas="EDUARDO (30 s). Propomos uma avaliação para AED I, com o código do começo. Na prática, a IA dá dicas, não a resposta. Logo depois, o aluno cria uma entrada que derruba o código, como um vetor só de negativos, e explica por quê. Uma semana depois, sem consulta, resolve uma tarefa nova: a posição do menor valor, com regra para empate. É uma proposta, ainda sem teste.">
+<h2 class="a" style="--i:1">Uma proposta de avaliação para AED I</h2>
+<p class="cita a" style="--i:1">Com o mesmo código do começo: o máximo que começa em zero</p>
+<div class="linha passos">
+<div class="etapa a" style="--i:2"><b>1. NA PRÁTICA</b><p>A IA dá dicas, não a resposta pronta.</p><p class="mini">“O que acontece se todos os valores forem negativos?”</p></div>
+<div class="seta a" style="--i:3"><svg class="ico" viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h40M32 3l10 9-10 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="etapa a" style="--i:3"><b>2. LOGO DEPOIS</b><p>O aluno cria uma entrada que derruba o código e explica a primeira troca do máximo.</p><p class="mini cod2">[-3, -7, -1] → 0, esperado -1</p></div>
+<div class="seta a" style="--i:4"><svg class="ico" viewBox="0 0 48 24" aria-hidden="true"><path d="M2 12h40M32 3l10 9-10 9" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+<div class="etapa a" style="--i:4"><b>3. UMA SEMANA DEPOIS</b><p>Sem consulta, uma tarefa nova: achar a <b class="em">posição do menor valor</b>, com regra para empate.</p><p class="mini">Mostra se ele adapta a lógica, não se decorou.</p></div>
+</div>
+<p class="nota a" style="--i:6">Junta o intervalo de uma semana de Coutinho et al. [2026] com as dicas avaliadas por Silva et al. [2026]. É uma proposta derivada da revisão, ainda sem teste.</p>
+</section>
+
+<section class="slide" data-notas="EDUARDO (25 s). Concluindo: a IA ajuda a acertar, mas as evidências de que ensina a resolver sozinho ainda são poucas. Os limites: olhamos só a SBC, com seleção nossa, e os estudos são pequenos. O próximo passo é comparar uma IA que só dá pistas com uma que entrega a solução. Obrigado! Ficamos abertos a perguntas.">
 <h2 class="a" style="--i:1">A IA ajuda a acertar, mas ainda não sabemos se ensina a resolver sozinho</h2>
 <div class="props">
-<div class="prop a" style="--i:2"><h3>Na prática</h3><p>Usar a IA para dar dicas, não respostas prontas.</p></div>
-<div class="prop a" style="--i:3"><h3>Na avaliação</h3><p>Uma tarefa nova, sem consulta, uma semana depois. Ex.: corrigir o máximo que começa em zero e depois achar a posição do menor valor.</p></div>
+<div class="prop a" style="--i:2"><h3>Limites desta revisão</h3><ul><li>Só um acervo: os anais da SBC (SOL).</li><li>Seleção intencional, sem contagem de todos os resultados da busca.</li><li>Amostras pequenas e versões diferentes das ferramentas, o que impede comparar números entre estudos.</li></ul></div>
+<div class="prop a" style="--i:3"><h3>Próximos passos</h3><ul><li>Comparar, em AED I, uma IA que só dá pistas com uma que entrega a solução, com pré-teste e avaliação sem consulta.</li><li>Ampliar para uma revisão sistemática, com protocolo e outras bases além do SOL.</li></ul></div>
 </div>
 <div class="rodape a" style="--i:5">
-<p class="fonte">Limites: só anais da SBC, seleção intencional e amostras pequenas.</p>
+<p class="fonte">Artigo, dados e slides: github.com/eduardomelo-dev/artigo</p>
 <p class="obrigado">Obrigado! Perguntas?</p>
 </div>
 </section>
